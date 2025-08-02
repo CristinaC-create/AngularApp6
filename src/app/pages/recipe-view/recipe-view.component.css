@@ -164,3 +164,8 @@
   margin: 0 auto;
   padding: 20px;
 }
+:host {
+  display: block;
+  background-color: #fff9e6;
+  min-height: 100vh;
+}

@@ -15,17 +15,19 @@
     <div class="recipe-details" *ngFor="let recipe of recipes">
       <h1>{{ recipe.name }}</h1>
 
-      <!-- Hardcoded image path based on recipe name -->
+      <!-- ✅ Updated to include all 6 images -->
       <img [src]="
-          recipe.name === 'Creamy Garlic Pasta' ? 'assets/images/pasta.jpeg' :
-          recipe.name === 'Grilled Chicken' ? 'assets/images/chicken.jpeg' :
-          recipe.name === 'Fresh Garden Salad' ? 'assets/images/salad.jpeg' :
-          ''
-        " alt="{{ recipe.name }}" style="width: 150px; height: auto; border-radius: 8px;" />
+        recipe.name === 'Creamy Garlic Pasta' ? 'assets/images/pasta.jpeg' :
+        recipe.name === 'Grilled Chicken' ? 'assets/images/chicken.jpeg' :
+        recipe.name === 'Fresh Garden Salad' ? 'assets/images/salad.jpeg' :
+        recipe.name === 'Tomato Basil Soup' ? 'assets/images/soup.jpeg' :
+        recipe.name === 'Spicy Veggie Burger' ? 'assets/images/burger.jpeg' :
+        recipe.name === 'Lemon Herb Salmon' ? 'assets/images/salmon.jpeg' :
+        'assets/images/default.jpeg'
+      " alt="{{ recipe.name }}" style="width: 150px; height: auto; border-radius: 8px;" />
 
       <p>{{ recipe.description }}</p>
 
-      <!-- Add to Cart Button -->
       <button (click)="addToCart(recipe)" class="btn cart-btn">Add to Cart</button>
 
       <section class="ingredients">

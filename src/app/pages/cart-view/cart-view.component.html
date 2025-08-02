@@ -6,12 +6,16 @@
     <div class="cart-grid">
       <div *ngFor="let item of items; let i = index" class="cart-card">
 
-        <!-- ✅ Hardcoded image mapping -->
+        <!-- ✅ Fixed hardcoded image mapping (corrected ternary chain) -->
         <img [src]="
-            item.name === 'Creamy Garlic Pasta' ? 'assets/images/pasta.jpeg' :
-            item.name === 'Grilled Chicken' ? 'assets/images/chicken.jpeg' :
-            item.name === 'Fresh Garden Salad' ? 'assets/images/salad.jpeg' : ''
-          " alt="{{ item.name }}" class="cart-thumb" />
+          item.name === 'Creamy Garlic Pasta' ? 'assets/images/pasta.jpeg' :
+          item.name === 'Grilled Chicken' ? 'assets/images/chicken.jpeg' :
+          item.name === 'Fresh Garden Salad' ? 'assets/images/salad.jpeg' :
+          item.name === 'Tomato Basil Soup' ? 'assets/images/soup.jpeg' :
+          item.name === 'Spicy Veggie Burger' ? 'assets/images/burger.jpeg' :
+          item.name === 'Lemon Herb Salmon' ? 'assets/images/salmon.jpeg' :
+          'assets/images/default.jpeg'
+        " alt="{{ item.name }}" class="cart-thumb" />
 
         <h3>{{ item.name }}</h3>
         <p class="description">Delicious choice to add to your meal lineup!</p>

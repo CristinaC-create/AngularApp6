@@ -125,3 +125,8 @@ button[routerLink]:hover {
 .cart-btn:hover {
   background-color: #e08700;
 }
+:host {
+  display: block;
+  background-color: #fff9e6;
+  min-height: 100vh;
+}
